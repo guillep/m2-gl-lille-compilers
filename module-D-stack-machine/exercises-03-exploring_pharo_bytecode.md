@@ -78,7 +78,7 @@ The goal is not to memorize bytecode instructions. Instead, use the compiler and
 
 ---
 
-# Exercises
+# Understanding the Topic
 
 ## 1. A minimal method
 
@@ -319,7 +319,7 @@ and sending the message:
 
 ---
 
-# Extra challenge — Find an example in Pharo
+# For the Curious: Extra challenge — Find an example in Pharo
 
 So far, all examples have been deliberately small.
 

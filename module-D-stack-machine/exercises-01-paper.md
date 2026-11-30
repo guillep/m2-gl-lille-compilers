@@ -228,9 +228,11 @@ if (condition == 0){
 
 ```
 
-# Level 1 — Basic stack programming
+# Understanding the Topic
 
-## Exercise 1 — Arithmetic expression
+## Level 1 — Basic stack programming
+
+### Exercise 1 — Arithmetic expression
 
 Produce a program that computes:
 
@@ -254,7 +256,7 @@ RESULT = [5]
 
 ---
 
-## Exercise 2 — Expression with repeated operands
+### Exercise 2 — Expression with repeated operands
 
 Produce a program that computes:
 
@@ -276,7 +278,7 @@ RESULT = [30]
 
 ---
 
-## Exercise 3 — A more complicated expression
+### Exercise 3 — A more complicated expression
 
 Produce a program that computes:
 
@@ -301,7 +303,7 @@ RESULT = [42]
 
 ---
 
-## Exercise 4 — Boolean expression
+### Exercise 4 — Boolean expression
 
 Produce a program that computes:
 
@@ -348,9 +350,9 @@ RESULT = [0]
 
 ---
 
-# Level 2 — Conditionals
+## Level 2 — Conditionals
 
-## Exercise 5 — Absolute value
+### Exercise 5 — Absolute value
 
 Produce a program that computes:
 
@@ -394,7 +396,7 @@ RESULT = [0]
 
 ---
 
-## Exercise 6 — Maximum of two values
+### Exercise 6 — Maximum of two values
 
 Produce a program that computes:
 
@@ -428,7 +430,7 @@ RESULT = [17]
 
 ---
 
-## Exercise 7 — Sign function
+### Exercise 7 — Sign function
 
 Produce a program that computes:
 
@@ -471,7 +473,7 @@ RESULT = [-1]
 
 ---
 
-## Exercise 8 — Conditional arithmetic
+### Exercise 8 — Conditional arithmetic
 
 Produce a program that computes:
 
@@ -506,11 +508,13 @@ RESULT = [12]
 
 ---
 
-# Level 3 — Loops
+# Mastery -- For the curious
+
+## Level 3 — Loops
 
 The following exercises require genuine loops using `LABEL`, `JUMP`, and `JUMP_IF_ZERO`.
 
-## Exercise 9 — Push values from N to 1
+### Exercise 9 — Push values from N to 1
 
 Produce a program that pushes to the stack all values from N to 1.
 Where `N` is the top of the stack.
@@ -527,7 +531,7 @@ RESULT = [5, 4, 3, 2 1]
 
 ---
 
-## Exercise 10 — Sum from 1 to n
+### Exercise 10 — Sum from 1 to n
 
 Produce a program that computes the sum from 1 to N.
 Where `N` is the top of the stack.
@@ -548,7 +552,7 @@ Because 1+2+3+4+5 = 15
 
 ---
 
-## Exercise 11 — Factorial
+### Exercise 11 — Factorial
 
 Produce a program that computes the N!.
 Where `N` is the top of the stack, and, for the sake of the exercise, is always > 1.
@@ -568,7 +572,7 @@ Remember N! = N*(N-1)! and 1!=0
 **Tip:** Can you reuse your solution of the previous exercise?
 
 ---
-## Exercise 12 — Count zeros
+### Exercise 12 — Count zeros
 
 Produce a program that computes the number of zeroes in the stack.
 Consider that at the bottom of the stack there is a non-zero `marker` value that you can use to compute when you finished.
