@@ -18,7 +18,9 @@ The bytecode should be derived directly from the structure of the AST. Pay parti
 
 ## Exercises
 
-For each program from the parsing exercises, provide:
+Take the programs from the parsing exercises.
+Consider "Understanding the Topic" as the main exercises in this guide.
+For each, provide:
 
 **Code**
 See the corresponding parsing exercise.

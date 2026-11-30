@@ -24,6 +24,8 @@ Program
 
 Your goal is to translate the tree-shaped AST into linear abstract stack code while preserving the structure of the functions. Introduce missing instructions you may need (e.g., to set values to variables), but check that with the teachers!
 
+# Understanding the Topic
+
 ## 1. Understand the target representation
 
 Before implementing the generator, inspect the AST produced for a program containing several functions.
@@ -201,6 +203,8 @@ function f() {
 ```
 
 Trace the stack and variable state through the generated instructions.
+
+# Mastery
 
 ## 8. Control flow
 

@@ -38,6 +38,8 @@ Only registers `R0` through `R5` are needed.
 
 ---
 
+# Understanding the Topic
+
 ## 1. Integer constants
 
 Start by loading constants into registers.
@@ -344,7 +346,7 @@ architecture-specific backend.
 
 ---
 
-# Final challenge
+# For the curious - Final challenge
 
 Without using any operation other than the ones introduced in these
 exercises, compute:

@@ -32,7 +32,9 @@ Do not consider compiler optimization flags in this exercise. Keep the compiler 
 
 ---
 
-# 1. Integer constants and moves
+# Understanding the Topic
+
+## 1. Integer constants and moves
 
 Start with the following C program:
 
@@ -45,7 +47,7 @@ int get_value(void)
 
 Compile it for x86-64, ARM64, and RISC-V.
 
-## Questions
+### Questions
 
 Look at the generated assembly.
 
@@ -65,7 +67,7 @@ Create a table:
 
 ---
 
-## Try another constant
+### Try another constant
 
 Change the program to:
 
@@ -97,7 +99,7 @@ This introduces an important ISA concept:
 
 ---
 
-# 2. Addition and subtraction
+## 2. Addition and subtraction
 
 Consider:
 
@@ -139,7 +141,7 @@ Compare the two programs.
 
 ---
 
-## Three operands or two?
+### Three operands or two?
 
 Pay particular attention to examples where an instruction looks conceptually like:
 
@@ -159,7 +161,7 @@ This is an important ISA-level difference.
 
 ---
 
-# 3. Combining arithmetic operations
+## 3. Combining arithmetic operations
 
 Now try:
 
@@ -198,7 +200,7 @@ b ─────┘
 
 ---
 
-# 4. Multiplication
+## 4. Multiplication
 
 Consider:
 
@@ -253,7 +255,7 @@ Focus on:
 
 ---
 
-# 5. Division
+## 5. Division
 
 Now consider:
 
@@ -287,7 +289,7 @@ Compare the generated code.
 
 ---
 
-## Signed versus unsigned division
+### Signed versus unsigned division
 
 Try these two programs:
 
@@ -325,7 +327,9 @@ ISA instructions
 
 ---
 
-# 6. Boolean values
+# Mastery
+
+## 6. Boolean values
 
 Now move from arithmetic to Boolean values.
 
@@ -356,7 +360,7 @@ int always_false(void)
 
 ---
 
-# 7. Comparisons
+## 7. Comparisons
 
 Consider:
 
@@ -387,7 +391,7 @@ int greater(int a, int b)
 
 Compare all three architectures.
 
-## Questions
+### Questions
 
 Pay particular attention to the **comparison mechanism**.
 
@@ -399,7 +403,7 @@ Pay particular attention to the **comparison mechanism**.
 
 ---
 
-## Important comparison
+### Important comparison
 
 This is one of the most important parts of the exercise.
 
@@ -434,7 +438,7 @@ and:
 
 ---
 
-# 8. `if` statements
+## 8. `if` statements
 
 Now use the comparison in a control-flow context.
 
@@ -471,7 +475,7 @@ Draw the control flow:
 
 ---
 
-# 9. A simple `if/else`
+## 9. A simple `if/else`
 
 Now consider:
 
@@ -503,7 +507,7 @@ Instead ask:
 
 ---
 
-# 10. Combining comparison and arithmetic
+## 10. Combining comparison and arithmetic
 
 Consider:
 
@@ -559,7 +563,9 @@ Which parts are ISA-specific?
 
 ---
 
-# 11. ISA detective work
+# For the Curious
+
+## 11. ISA detective work
 
 You have now seen several different operations:
 
@@ -597,7 +603,7 @@ For each architecture, record:
 
 ---
 
-# 12. Final challenge — Same C, three ISAs
+## 12. Final challenge — Same C, three ISAs
 
 Consider:
 
@@ -633,7 +639,7 @@ For each architecture, annotate the assembly with comments showing which C opera
 
 ---
 
-# 13. What did the ISA change?
+## 13. What did the ISA change?
 
 Look back at all the examples.
 
@@ -673,7 +679,7 @@ Why can three completely different sequences of machine instructions all correct
 
 ---
 
-# Deliverable
+## Final Report
 
 Submit a short report containing:
 
