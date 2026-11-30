@@ -134,6 +134,8 @@ Message
 
 For example, `array at: 3 put: 42` builds one message with selector `at:put:` and two arguments.
 
+# Understanding the Topic
+
 ## Exercise 1 — Literals
 
 Draw the grammar derivation and its AST for:
@@ -255,6 +257,8 @@ result := 3 + 4
 The left-hand side is a variable, while the right-hand side is an expression.
 
 ---
+
+# For the Curious
 
 ## Exercise 10 — Blocks
 

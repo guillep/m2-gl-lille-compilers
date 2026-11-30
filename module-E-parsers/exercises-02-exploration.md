@@ -27,11 +27,9 @@ source program → grammar → AST
 
 You will not implement the parser. Instead, you will use the grammar and the generated parser to investigate the language and the AST representation.
 
-## 0. Load the Image first
+# Understanding the Topic
 
-TODO
-
-## 1. Explore the grammar first
+## 1. Explore the grammar
 
 Start by reading the grammar in `SmiParser class >> #definitionComment`.
 
@@ -231,6 +229,8 @@ and:
 ```
 
 Compare your predictions with the generated ASTs.
+
+# For the Curious
 
 ## 6. Arrays
 
